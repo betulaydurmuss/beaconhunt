@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>beaconhunt</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/overview" aria-label="beaconhunt home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="10" fill="#07110f" stroke="#39ff9f" stroke-opacity=".45"/>
+          <path d="M5 24h6l2-10 3 16 3-12 2 6h3l2-10 3 16 2-6h4" fill="none" stroke="#39ff9f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">beacon<b>hunt</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Pages">
+        <p class="nav-label">Signal</p>
+        <a href="#/overview" data-page="overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zm0 7h6v-5H4zm10 0h6v-9h-6zm0-16v5h6V4z"/></svg><span>Overview</span></a>
+        <a href="#/scope" data-page="scope"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 3 12 3-9 2 3h4"/></svg><span>Scope</span></a>
+        <a href="#/rhythm" data-page="rhythm"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 15a1 1 0 1 0 0 .01M12 9a1 1 0 1 0 0 .01M16 13a1 1 0 1 0 0 .01M18 6a1 1 0 1 0 0 .01"/></svg><span>Rhythm map</span></a>
+        <p class="nav-label">Investigate</p>
+        <a href="#/beacons" data-page="beacons"><svg viewBox="0 0 24 24"><path d="M12 12a2 2 0 1 0 0 .01M8.5 15.5a5 5 0 0 1 0-7M15.5 8.5a5 5 0 0 1 0 7M5.6 18.4a9 9 0 0 1 0-12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg><span>Beacons</span><em class="nav-count" id="nav-beacons">0</em></a>
+        <a href="#/hosts" data-page="hosts"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H4zM9 19h6M12 15v4"/></svg><span>Hosts</span></a>
+        <a href="#/dests" data-page="dests"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Destinations</span></a>
+        <a href="#/attack" data-page="attack"><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zm6 0h4v9h-4zm6 0h4v6h-4z"/></svg><span>ATT&amp;CK</span></a>
+        <a href="#/conns" data-page="conns"><svg viewBox="0 0 24 24"><path d="M5 5h14M5 9h10M5 13h14M5 17h8"/></svg><span>Connections</span></a>
+        <p class="nav-label">System</p>
+        <a href="#/about" data-page="about"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6m0-9v.01"/></svg><span>About</span></a>
+      </nav>
+
+      <div class="side-foot">
+        <div class="live" id="live"><i></i><span>connecting</span></div>
+        <div class="rate"><svg id="rate-spark" viewBox="0 0 120 26" preserveAspectRatio="none"></svg><span id="rate-text">0 conns / min</span></div>
+        <div class="mode" id="mode">-</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Overview</h1>
+          <p id="page-sub" class="sub">-</p>
+        </div>
+        <div class="top-right">
+          <span class="chip mono" id="span-chip">-</span>
+          <span class="risk-pill" id="risk-pill"><i></i><span>risk</span><b>0</b></span>
+        </div>
+      </header>
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <div class="toast-stack" id="toasts" aria-live="assertive"></div>
+  <div class="tip" id="tip" role="tooltip"></div>
+  <script src="viz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
