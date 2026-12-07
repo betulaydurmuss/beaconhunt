@@ -1,0 +1,15 @@
+# Loopback demo: the container listens on all of its own interfaces, but the
+# port is published on the host's loopback only.
+services:
+  beaconhunt:
+    build:
+      context: ..
+    image: beaconhunt:local
+    environment:
+      BEACONHUNT_TOKEN: ${BEACONHUNT_TOKEN:-change-me}
+    ports:
+      - "127.0.0.1:8741:8741"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
