@@ -1,0 +1,3 @@
+# time and update checks are periodic by design
+192.0.2.123
+updates.example.com
