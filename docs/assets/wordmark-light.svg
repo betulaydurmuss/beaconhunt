@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="72" viewBox="0 0 400 72" role="img" aria-label="beaconhunt">
+  <rect x="4" y="4" width="64" height="64" rx="16" fill="#ffffff" stroke="#0e9f60" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M10 40h9l4-16 5 26 5-20 3 10h6l4-16 5 26 3-10h6" fill="none" stroke="#0e9f60" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="86" y="46" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" letter-spacing="-1"><tspan fill="#4f6560">beacon</tspan><tspan fill="#0a7a49" font-weight="700">hunt</tspan></text>
+  <text x="88" y="63" font-family="Consolas, Menlo, monospace" font-size="10.5" letter-spacing="2.4" fill="#4f6560">C2 BEACON DETECTION &#183; ZEEK &#183; SQUID</text>
+</svg>
